@@ -1,0 +1,966 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T13:21:47",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8db8956c-1b3d-46f6-b013-597065e9f8f8",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR039 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 45.72,
+                                "y": 45.72
+                            },
+                            "uuid": "d3f23180-fb3d-41c1-8650-3e598dc9b418"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 ピン 83 [PD2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 236.22
+                            },
+                            "uuid": "c98cfd9e-3532-4e41-a125-663a66024d99"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 ピン 80 [PC12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 241.3
+                            },
+                            "uuid": "db844e9f-3e3f-49fd-9d14-e70fb390acd5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "ピンのタイプ Output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U3 ピン 5 [SDO, Output, Line]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 123.19
+                            },
+                            "uuid": "c3339a52-cd71-432c-8643-8cd51ef560d4"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 1 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 88.9
+                            },
+                            "uuid": "9f56fc8f-76ab-430c-83f2-6679aedaa7ae"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U8 ピン 7 [VDD, Power input, Line]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 172.72
+                            },
+                            "uuid": "ee101a64-fb58-44e9-bdf4-2e70ea6d847b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 1 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 88.9
+                            },
+                            "uuid": "9f56fc8f-76ab-430c-83f2-6679aedaa7ae"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 4 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 88.9
+                            },
+                            "uuid": "402b2b7c-fa47-473b-8007-ca34a30540dc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 4 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 88.9
+                            },
+                            "uuid": "402b2b7c-fa47-473b-8007-ca34a30540dc"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 5 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 88.9
+                            },
+                            "uuid": "2c79deed-88c7-4261-969b-d3e51c22e842"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 5 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 88.9
+                            },
+                            "uuid": "2c79deed-88c7-4261-969b-d3e51c22e842"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 6 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 242.57,
+                                "y": 88.9
+                            },
+                            "uuid": "2ccc1ce4-8310-4ce3-bfd3-65ea3d89924c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 172.72
+                            },
+                            "uuid": "7d1d18b8-8a34-4ff9-803e-f6d920be5af5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 6 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 242.57,
+                                "y": 88.9
+                            },
+                            "uuid": "2ccc1ce4-8310-4ce3-bfd3-65ea3d89924c"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 10 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 88.9
+                            },
+                            "uuid": "f32f5c78-5373-41e5-a8ec-7d77ab3e60d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 10 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 88.9
+                            },
+                            "uuid": "f32f5c78-5373-41e5-a8ec-7d77ab3e60d7"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 11 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 88.9
+                            },
+                            "uuid": "d74f8d9c-f850-44a6-ba9f-78b69adccb0b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 11 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 88.9
+                            },
+                            "uuid": "d74f8d9c-f850-44a6-ba9f-78b69adccb0b"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 15 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 88.9
+                            },
+                            "uuid": "a99aa10f-c228-468e-8bda-a2eb3126e936"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 15 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 88.9
+                            },
+                            "uuid": "a99aa10f-c228-468e-8bda-a2eb3126e936"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 16 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 88.9
+                            },
+                            "uuid": "4e069789-a013-437f-893d-87572b462803"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "ピンのタイプ Power output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U4 ピン 16 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 88.9
+                            },
+                            "uuid": "4e069789-a013-437f-893d-87572b462803"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 20 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 255.27,
+                                "y": 88.9
+                            },
+                            "uuid": "79e8640d-a707-4b17-8a44-b19df91a4d12"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR09 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 283.21
+                            },
+                            "uuid": "d0684f4e-64a0-4aac-b6f8-bc84308ae3cd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "ピンのタイプ Output と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U5 ピン 5 [SDO, Output, Line]",
+                            "pos": {
+                                "x": 285.75,
+                                "y": 124.46
+                            },
+                            "uuid": "ba2c9aab-2fce-4ed4-aa0c-af2644e9bce1"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 20 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 255.27,
+                                "y": 88.9
+                            },
+                            "uuid": "79e8640d-a707-4b17-8a44-b19df91a4d12"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR05 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 121.92
+                            },
+                            "uuid": "7480ffb4-87a4-4a56-864c-21d2d12be8a4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U7 ピン 18 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 353.06,
+                                "y": 161.29
+                            },
+                            "uuid": "3d3ab876-b307-407d-92a1-174ff5d6190e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U7 ピン 18 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 353.06,
+                                "y": 161.29
+                            },
+                            "uuid": "3d3ab876-b307-407d-92a1-174ff5d6190e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "ピンのタイプ Bidirectional と Power output が接続されています",
+                    "items": [
+                        {
+                            "description": "Symbol U10 ピン 4 [GND, Bidirectional, Line]",
+                            "pos": {
+                                "x": 48.26,
+                                "y": 58.42
+                            },
+                            "uuid": "d381af67-ab24-4356-925e-868650fcd6b1"
+                        },
+                        {
+                            "description": "Symbol U4 ピン 1 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 88.9
+                            },
+                            "uuid": "9f56fc8f-76ab-430c-83f2-6679aedaa7ae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "シンボル ライブラリ 'Unknown' が '${UNKNOWN_KICAD_LIB}/Unknown.kicad_sym' 内に見つかりません",
+                    "items": [
+                        {
+                            "description": "シンボル U10 [LMR51635]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 52.07
+                            },
+                            "uuid": "6c508a31-f844-4552-b4fa-cf1399617ccf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'LoRa2_TXD'",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 251.46
+                            },
+                            "uuid": "7d7cc611-1b31-4b1e-9e49-dad7761fc0b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'LoRa2_RXD'",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 254.0
+                            },
+                            "uuid": "d41c7e81-610e-4b0b-be3d-a57141d8dba2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "未接続の配線終端",
+                    "items": [
+                        {
+                            "description": "垂直ワイヤー, 長さ 1.27 mm",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 156.21
+                            },
+                            "uuid": "234ddb44-7c43-44be-92f1-020e3da2daf1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'WSP_ST' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U2 [STM32F413VHT6]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 226.06
+                            },
+                            "uuid": "1c9c372a-c1ba-4ee0-84ef-0963d288a7fe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'WSP_ST' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U2 [STM32F413VHT6]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 226.06
+                            },
+                            "uuid": "1c9c372a-c1ba-4ee0-84ef-0963d288a7fe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'T_VCP_RX'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 190.5
+                            },
+                            "uuid": "14462ad5-9970-4593-9f8c-ef39e09b6019"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'T_VCP_TX'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 193.04
+                            },
+                            "uuid": "982ba744-4b75-4734-a5ba-d616ae7a6dbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'SWDIO'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 200.66
+                            },
+                            "uuid": "7e69307a-c330-4cf5-a792-9795db343155"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'SWCLK'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 203.2
+                            },
+                            "uuid": "b92e9153-e121-4daf-bf75-7606e7610afc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'LoRa2_AUX'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 254.0
+                            },
+                            "uuid": "23472de5-dd98-485a-bcb6-fcf27bd51e60"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'LoRa2_M0'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 266.7
+                            },
+                            "uuid": "4336bc70-f45b-485b-a091-198d7eac5948"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'LoRa2_M1'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 269.24
+                            },
+                            "uuid": "bd905a5d-d7e9-45b0-bf99-310ad511d861"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'STM32_GNSS_TXD'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 274.32
+                            },
+                            "uuid": "ab00f70a-e33e-47a7-95aa-6c5e34378d9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Unknown' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U3 [AE_BME280]",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 121.92
+                            },
+                            "uuid": "25b97b3a-90d4-4370-a1c4-879b02d1aaea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "シンボル ライブラリ 'Unknown' が '${UNKNOWN_KICAD_LIB}/Unknown.kicad_sym' 内に見つかりません",
+                    "items": [
+                        {
+                            "description": "シンボル U3 [AE_BME280]",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 121.92
+                            },
+                            "uuid": "25b97b3a-90d4-4370-a1c4-879b02d1aaea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C5 [C_Small]",
+                            "pos": {
+                                "x": 214.63,
+                                "y": 39.37
+                            },
+                            "uuid": "3d3a57bf-f7aa-435d-bff1-ff9e8c940b68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C4 [C_Small]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 39.37
+                            },
+                            "uuid": "0bd41dc6-6afb-4caf-8c73-0f53f9960750"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'WSP_ROHM' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U8 [ML8511]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 172.72
+                            },
+                            "uuid": "40254edb-18c6-43d2-bf80-d1d636aea106"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'WSP_ROHM' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U8 [ML8511]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 172.72
+                            },
+                            "uuid": "40254edb-18c6-43d2-bf80-d1d636aea106"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Unknown' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U1 [E22-900T30D_E220-900T22S(JP)_versa...]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 292.1
+                            },
+                            "uuid": "ca770b56-c0be-451a-8a63-aec17c6da783"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "シンボル ライブラリ 'Unknown' が '${UNKNOWN_KICAD_LIB}/Unknown.kicad_sym' 内に見つかりません",
+                    "items": [
+                        {
+                            "description": "シンボル U1 [E22-900T30D_E220-900T22S(JP)_versa...]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 292.1
+                            },
+                            "uuid": "ca770b56-c0be-451a-8a63-aec17c6da783"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Unknown' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U6 [E22-900T30D_E220-900T22S(JP)_versa...]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 326.39
+                            },
+                            "uuid": "4a2d1571-5f47-468a-a563-19a9b612a2e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "シンボル ライブラリ 'Unknown' が '${UNKNOWN_KICAD_LIB}/Unknown.kicad_sym' 内に見つかりません",
+                    "items": [
+                        {
+                            "description": "シンボル U6 [E22-900T30D_E220-900T22S(JP)_versa...]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 326.39
+                            },
+                            "uuid": "4a2d1571-5f47-468a-a563-19a9b612a2e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Unknown' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U4 [SAM-M10Q-00B]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 64.77
+                            },
+                            "uuid": "d74b0d43-1ba2-4c03-994a-7e1f4d38a3a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "シンボル ライブラリ 'Unknown' が '${UNKNOWN_KICAD_LIB}/Unknown.kicad_sym' 内に見つかりません",
+                    "items": [
+                        {
+                            "description": "シンボル U4 [SAM-M10Q-00B]",
+                            "pos": {
+                                "x": 245.11,
+                                "y": 64.77
+                            },
+                            "uuid": "d74b0d43-1ba2-4c03-994a-7e1f4d38a3a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C1 [C_Small]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 289.56
+                            },
+                            "uuid": "cb158235-0389-49bc-ae34-1f2c5305d997"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C2 [C_Small]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 323.85
+                            },
+                            "uuid": "4c2597ee-61ca-49b9-b402-4fb94953b311"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Unknown' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U5 [AE_BME280]",
+                            "pos": {
+                                "x": 270.51,
+                                "y": 123.19
+                            },
+                            "uuid": "49fa513a-ba61-4760-bd7a-b0269ed70eb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "シンボル ライブラリ 'Unknown' が '${UNKNOWN_KICAD_LIB}/Unknown.kicad_sym' 内に見つかりません",
+                    "items": [
+                        {
+                            "description": "シンボル U5 [AE_BME280]",
+                            "pos": {
+                                "x": 270.51,
+                                "y": 123.19
+                            },
+                            "uuid": "49fa513a-ba61-4760-bd7a-b0269ed70eb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "ラベル 'GNSS_TXD'",
+                            "pos": {
+                                "x": 275.59,
+                                "y": 62.23
+                            },
+                            "uuid": "7eef62ed-455e-4b5d-bc6c-d6fbedc06208"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C6 [C_Small]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 49.53
+                            },
+                            "uuid": "aa84c354-7260-4e83-85b3-059bb0488ce3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'WSP_REYAX' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U9 [RYUW122]",
+                            "pos": {
+                                "x": 356.87,
+                                "y": 71.12
+                            },
+                            "uuid": "501276ee-e746-4485-91ca-deb33e5ea74b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'WSP_REYAX' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル U9 [RYUW122]",
+                            "pos": {
+                                "x": 356.87,
+                                "y": 71.12
+                            },
+                            "uuid": "501276ee-e746-4485-91ca-deb33e5ea74b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C32 [C_Small]",
+                            "pos": {
+                                "x": 466.09,
+                                "y": 38.1
+                            },
+                            "uuid": "b3022d88-f3d4-419d-8cf3-c1e363960d24"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "シンボル 'C_Small' が、ライブラリ 'Device' のコピーと一致しません",
+                    "items": [
+                        {
+                            "description": "シンボル C33 [C_Small]",
+                            "pos": {
+                                "x": 466.09,
+                                "y": 41.91
+                            },
+                            "uuid": "a3f46755-60d9-4434-9ca0-430115628069"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "meteorological_observation.kicad_sch"
+}

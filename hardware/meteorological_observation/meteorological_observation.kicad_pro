@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "26'MON_MP.kicad_pro",
+    "filename": "meteorological_observation.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -457,18 +457,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "26'MON_MP.kicad_sch",
-        "name": "26'MON_MP",
+        "filename": "meteorological_observation.kicad_sch",
+        "name": "meteorological_observation",
         "uuid": "8db8956c-1b3d-46f6-b013-597065e9f8f8"
       }
     ],
-    "used_designators": "#PWR1-38,#PWR40,#PWR76-79,#PWR103-110,#PWR113-118,#PWR129,AE\\-ML1-3,C1-12,C32-33,C45-54,D1,J7,R1-4,R10,R15-20,R39,U1-10,Y3-4",
+    "used_designators": "#PWR1-38,#PWR40,#PWR46-94,#PWR103-110,#PWR113-118,#PWR121,#PWR129,#PWR132-135,#PWR139-140,AE\\-ML1-3,C1-12,C15-34,C45-54,C57-58,D1,J1-3,J7,L2-3,R1-4,R7-13,R15-20,R39,U1-15,U17-18,Y3-4",
     "variants": []
   },
   "sheets": [
     [
       "8db8956c-1b3d-46f6-b013-597065e9f8f8",
-      "26'MON_MP"
+      "meteorological_observation"
     ]
   ],
   "text_variables": {},
