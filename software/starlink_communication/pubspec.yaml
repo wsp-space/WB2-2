@@ -1,0 +1,19 @@
+name: starlink_communication
+description: A sample command-line application.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.13.7
+
+# Add regular dependencies here.
+dependencies:
+  fixnum: ^1.1.1
+  grpc: ^5.2.1
+  mqtt_client: ^10.14.0
+  path: ^1.9.0
+  protobuf: ^6.1.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
